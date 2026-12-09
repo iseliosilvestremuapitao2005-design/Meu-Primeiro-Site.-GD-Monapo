@@ -1,0 +1,13 @@
+.caixa{
+    /*Ela remove o espaco e o elemento*/
+    display: none;
+    /*Ela remove  o elemento e deixa espaco*/
+    visibility: hidden;
+    /*Ela deixa o espaco e o elemento*/
+    visibility: visible;
+    width: 300px;
+    height: 100px;
+    padding: 20px;
+    border: 5px solid green;
+    margin: 30px;
+}
